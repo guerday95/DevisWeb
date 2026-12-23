@@ -1,0 +1,707 @@
+
+/* =========================================
+   CLEANPRO - MODELE NETTOYAGE
+   Créé par DevisWeb
+   ========================================= */
+
+.nettoyage-page {
+  --clean-dark: #0f2942;
+  --clean-green: #10b981;
+  --clean-green-dark: #047857;
+  --clean-light: #f0fdf8;
+  --clean-white: #ffffff;
+  --clean-grey: #64748b;
+  --clean-border: #dce8e4;
+
+  background: var(--clean-white);
+  color: var(--clean-dark);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.nettoyage-page * {
+  box-sizing: border-box;
+}
+
+.nettoyage-page section[id] {
+  scroll-margin-top: 100px;
+}
+
+/* =========================================
+   BANDEAU DEMONSTRATION
+   ========================================= */
+
+.demo-banner {
+  background: var(--clean-dark);
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.demo-banner a {
+  color: #6ee7b7;
+  margin-left: 12px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* =========================================
+   NAVIGATION
+   ========================================= */
+
+.nettoyage-page .header {
+  background: white;
+  border-bottom: 1px solid var(--clean-border);
+}
+
+.nettoyage-page .logo {
+  color: var(--clean-dark);
+  font-size: 28px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.nettoyage-page .logo span {
+  color: var(--clean-green-dark);
+}
+
+.nettoyage-page .nav-links a {
+  color: var(--clean-dark);
+  font-weight: 600;
+}
+
+.nettoyage-page .nav-links a:hover {
+  color: var(--clean-green-dark);
+}
+
+.nettoyage-page .menu-toggle {
+  color: var(--clean-dark);
+}
+
+/* =========================================
+   HERO
+   ========================================= */
+
+.clean-hero {
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  padding: 100px 0;
+  background:
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(16, 185, 129, 0.25),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      #0f2942,
+      #164e50
+    );
+  color: white;
+}
+
+.clean-hero-content {
+  width: 100%;
+}
+
+.clean-label {
+  display: inline-block;
+  background: rgba(16, 185, 129, 0.15);
+  color: #a7f3d0;
+  border: 1px solid rgba(110, 231, 183, 0.4);
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.clean-hero h1 {
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.15;
+  font-weight: 800;
+  max-width: 800px;
+  margin-bottom: 24px;
+  color: white;
+}
+
+.clean-hero p {
+  max-width: 600px;
+  font-size: 18px;
+  color: #d5e7e5;
+  margin-bottom: 35px;
+}
+
+.clean-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* =========================================
+   BOUTONS
+   ========================================= */
+
+.clean-btn,
+.clean-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.clean-btn {
+  background: var(--clean-green);
+  color: var(--clean-dark);
+}
+
+.clean-btn:hover {
+  background: #34d399;
+  transform: translateY(-2px);
+}
+
+.clean-btn-outline {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  color: white;
+}
+
+.clean-btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* =========================================
+   SECTIONS GENERALES
+   ========================================= */
+
+.clean-section {
+  padding: 85px 0;
+}
+
+.clean-section-title {
+  max-width: 700px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.clean-section-title span {
+  color: var(--clean-green-dark);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.clean-section-title h2 {
+  font-size: clamp(27px, 4vw, 40px);
+  line-height: 1.25;
+  color: var(--clean-dark);
+  margin: 12px 0 15px;
+}
+
+.clean-section-title p {
+  color: var(--clean-grey);
+  font-size: 16px;
+}
+
+/* =========================================
+   PRESTATIONS
+   ========================================= */
+
+.clean-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.clean-service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: white;
+  border: 1px solid var(--clean-border);
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(15, 41, 66, 0.04);
+  transition: 0.3s ease;
+}
+
+.clean-service-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--clean-green);
+  box-shadow: 0 12px 30px rgba(15, 41, 66, 0.09);
+}
+
+.clean-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--clean-light);
+  color: var(--clean-green-dark);
+  border-radius: 15px;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.clean-service-card h3 {
+  font-size: 20px;
+  color: var(--clean-dark);
+  margin-bottom: 12px;
+}
+
+.clean-service-card p {
+  font-size: 15px;
+  color: var(--clean-grey);
+  margin-bottom: 22px;
+}
+
+.clean-service-card a {
+  color: var(--clean-green-dark);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  margin-top: auto;
+}
+
+.clean-service-card a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   AVANTAGES
+   ========================================= */
+
+.clean-advantages {
+  padding: 80px 0;
+  background: var(--clean-light);
+}
+
+.clean-advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.clean-advantage {
+  text-align: center;
+  padding: 25px 18px;
+}
+
+.clean-advantage .clean-icon {
+  background: white;
+  margin: 0 auto 18px;
+  border: 1px solid var(--clean-border);
+}
+
+.clean-advantage h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.clean-advantage p {
+  color: var(--clean-grey);
+  font-size: 14px;
+}
+
+/* =========================================
+   ETAPES
+   ========================================= */
+
+.clean-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.clean-step {
+  text-align: center;
+  padding: 30px 20px;
+  border: 1px solid var(--clean-border);
+  border-radius: 18px;
+  background: white;
+}
+
+.step-number {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--clean-dark);
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
+  border-radius: 50%;
+}
+
+.clean-step h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.clean-step p {
+  font-size: 15px;
+  color: var(--clean-grey);
+}
+
+/* =========================================
+   SECTION DEVIS
+   ========================================= */
+
+.clean-quote {
+  background: var(--clean-dark);
+  padding: 85px 0;
+  color: white;
+}
+
+.clean-quote-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  align-items: start;
+  gap: 60px;
+}
+
+.clean-quote-info {
+  padding-top: 30px;
+}
+
+.clean-quote-info > span {
+  display: inline-block;
+  color: #6ee7b7;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.clean-quote-info h2 {
+  color: white;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.25;
+  margin-bottom: 25px;
+}
+
+.clean-quote-info p {
+  color: #cbd5e1;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.clean-quote-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.clean-quote-info li {
+  color: #d1fae5;
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+/* =========================================
+   FORMULAIRE
+   ========================================= */
+
+.clean-form {
+  background: white;
+  color: var(--clean-dark);
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  min-width: 0;
+}
+
+.clean-form h3 {
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.clean-form-group {
+  margin-bottom: 18px;
+}
+
+.clean-form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.clean-form-group input,
+.clean-form-group select,
+.clean-form-group textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 15px;
+  border: 1px solid var(--clean-border);
+  border-radius: 9px;
+  background: #f8fafc;
+  color: var(--clean-dark);
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.clean-form-group input:focus,
+.clean-form-group select:focus,
+.clean-form-group textarea:focus {
+  border-color: var(--clean-green);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+.clean-form-group textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.clean-submit {
+  width: 100%;
+  padding: 17px;
+  border: none;
+  border-radius: 10px;
+  background: #047857;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.clean-submit:hover {
+  background: #065f46;
+}
+
+.clean-form-note {
+  margin-top: 15px;
+  color: var(--clean-grey);
+  font-size: 12px;
+  text-align: center;
+}
+
+.clean-form .form-status {
+  color: var(--clean-green-dark);
+  font-size: 14px;
+  text-align: center;
+}
+
+.clean-form .form-status:not(:empty) {
+  margin-top: 15px;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.clean-footer {
+  background: #091c2e;
+  color: #94a3b8;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.clean-footer h3 {
+  color: white;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.clean-footer p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.clean-footer a {
+  color: #6ee7b7;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.clean-footer a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   WHATSAPP FLOTTANT
+   ========================================= */
+
+.nettoyage-page .whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #0f2942;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  text-decoration: none;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  transition: 0.25s ease;
+}
+
+.nettoyage-page .whatsapp-float:hover {
+  transform: scale(1.08);
+}
+
+.nettoyage-page a:focus-visible,
+.nettoyage-page button:focus-visible {
+  outline: 3px solid #34d399;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   RESPONSIVE - TABLETTE
+   ========================================= */
+
+@media (max-width: 1024px) {
+
+  .clean-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .clean-advantages-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .clean-quote-grid {
+    gap: 35px;
+  }
+
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  .nettoyage-page .nav-links {
+    background: white;
+  }
+
+  .clean-hero {
+    min-height: auto;
+    padding: 75px 0;
+  }
+
+  .clean-hero h1 {
+    font-size: 38px;
+  }
+
+  .clean-hero p {
+    font-size: 16px;
+  }
+
+  .clean-section,
+  .clean-advantages,
+  .clean-quote {
+    padding: 60px 0;
+  }
+
+  .clean-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .clean-quote-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .clean-quote-info {
+    padding-top: 0;
+  }
+
+  .clean-form {
+    padding: 25px;
+  }
+
+}
+
+/* =========================================
+   RESPONSIVE - PETITS ECRANS
+   ========================================= */
+
+@media (max-width: 480px) {
+
+  .demo-banner {
+    font-size: 11px;
+  }
+
+  .demo-banner a {
+    display: block;
+    margin: 5px 0 0;
+  }
+
+  .clean-hero {
+    padding: 60px 0;
+  }
+
+  .clean-hero h1 {
+    font-size: 32px;
+  }
+
+  .clean-hero-buttons {
+    flex-direction: column;
+  }
+
+  .clean-btn,
+  .clean-btn-outline {
+    width: 100%;
+    text-align: center;
+  }
+
+  .clean-services-grid,
+  .clean-advantages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .clean-service-card {
+    padding: 25px;
+  }
+
+  .clean-form {
+    padding: 20px;
+  }
+
+  .clean-form h3 {
+    font-size: 21px;
+  }
+
+  .nettoyage-page .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    bottom: 18px;
+    right: 18px;
+    font-size: 25px;
+  }
+
+}
+
+/* =========================================
+   ACCESSIBILITE - ANIMATIONS REDUITES
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .nettoyage-page *,
+  .nettoyage-page *::before,
+  .nettoyage-page *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+}

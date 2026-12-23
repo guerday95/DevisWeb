@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="480" height="120"
+     viewBox="0 0 480 120">
+
+  <rect x="8" y="8" width="104"
+        height="104" rx="24"
+        fill="#101d35"/>
+
+  <path d="M32 30 H56
+           C96 30 96 90 56 90 H32 Z
+           M47 45 V75 H56
+           C76 75 76 45 56 45 Z"
+        fill="#ffffff"
+        fill-rule="evenodd"/>
+
+  <circle cx="91" cy="91" r="8"
+          fill="#247bfa"/>
+
+  <text x="135" y="72"
+        font-family="Arial"
+        font-size="52"
+        font-weight="bold"
+        fill="#101d35">Devis<tspan fill="#247bfa">Web</tspan></text>
+
+  <text x="138" y="99"
+        font-family="Arial"
+        font-size="14"
+        fill="#66748a">Votre métier. Votre site. Vos clients.</text>
+
+</svg>

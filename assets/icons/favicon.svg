@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 80 80">
+
+  <rect width="80"
+        height="80"
+        rx="18"
+        fill="#101d35"/>
+
+  <path d="M15 15 H35
+           C70 15 70 65 35 65 H15 Z
+           M28 28 V52 H35
+           C52 52 52 28 35 28 Z"
+        fill="#ffffff"
+        fill-rule="evenodd"/>
+
+  <circle cx="64"
+          cy="64"
+          r="7"
+          fill="#247bfa"/>
+
+</svg>

@@ -1,0 +1,49 @@
+
+{
+  "id": "./",
+  "name": "DevisWeb - Création de sites professionnels",
+  "short_name": "DevisWeb",
+  "description": "Création de sites internet professionnels adaptés à votre métier avec formulaires de devis et intégration WhatsApp.",
+  "lang": "fr-FR",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#101d35",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Nos modèles",
+      "short_name": "Modèles",
+      "url": "./pages/modeles.html"
+    },
+    {
+      "name": "Nos tarifs",
+      "short_name": "Tarifs",
+      "url": "./pages/tarifs.html"
+    },
+    {
+      "name": "Demander un devis",
+      "short_name": "Devis",
+      "url": "./pages/contact.html#demande"
+    }
+  ]
+}

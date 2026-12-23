@@ -1,0 +1,349 @@
+
+/* =========================================
+   DEVISWEB - RESPONSIVE DESIGN
+   ========================================= */
+
+
+/* =========================================
+   TABLETTES ET PETITS ORDINATEURS
+   ========================================= */
+
+@media screen and (max-width: 1024px) {
+
+  .container {
+    width: min(100% - 40px, 900px);
+  }
+
+  .hero-content {
+    gap: 35px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .trades-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-grid {
+    gap: 15px;
+  }
+
+  .service-card {
+    padding: 25px 20px;
+  }
+
+  .about-content {
+    gap: 40px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+}
+
+
+/* =========================================
+   TABLETTES
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+  .navbar {
+    min-height: 72px;
+  }
+
+  /* MENU MOBILE */
+
+  .menu-toggle {
+    display: block;
+    z-index: 1002;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+
+    padding: 15px 20px 25px;
+
+    background: var(--white);
+    border-top: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 13px 10px;
+    font-size: 15px;
+  }
+
+  .nav-links .nav-cta {
+    text-align: center;
+    margin-top: 8px;
+  }
+
+
+  /* HERO */
+
+  .hero {
+    padding: 70px 0 80px;
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 46px;
+  }
+
+  .hero-text > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons,
+  .hero-trust {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    padding: 10px 25px;
+  }
+
+
+  /* SECTIONS */
+
+  .section {
+    padding: 70px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 40px;
+  }
+
+
+  /* SERVICES */
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    padding: 25px;
+  }
+
+
+  /* METIERS */
+
+  .trades-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+  /* A PROPOS */
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+
+  /* CONTACT */
+
+  .contact-form {
+    padding: 22px;
+  }
+
+
+  /* FOOTER */
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+}
+
+
+/* =========================================
+   SMARTPHONES
+   ========================================= */
+
+@media screen and (max-width: 480px) {
+
+  .container {
+    width: calc(100% - 30px);
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .logo-icon {
+    width: 37px;
+    height: 37px;
+    font-size: 21px;
+  }
+
+
+  /* HERO */
+
+  .hero {
+    padding: 55px 0 65px;
+  }
+
+  .hero h1 {
+    font-size: 37px;
+    letter-spacing: -1px;
+  }
+
+  .hero-text > p {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .hero-trust {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .hero-visual {
+    padding: 5px 15px;
+  }
+
+  .visual-content {
+    padding: 25px 20px;
+  }
+
+  .visual-title {
+    font-size: 21px;
+  }
+
+  .floating-card {
+    right: -12px;
+    bottom: 15px;
+    padding: 10px;
+  }
+
+
+  /* TITRES */
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .section-heading h2,
+  .about h2,
+  .contact h2 {
+    font-size: 30px;
+  }
+
+
+  /* CARTES METIERS */
+
+  .trades-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trade-card {
+    padding: 25px;
+  }
+
+  .trade-card p {
+    min-height: auto;
+  }
+
+
+  /* FORMULAIRE */
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    padding: 18px;
+  }
+
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    font-size: 16px;
+  }
+
+  .btn {
+    padding: 13px 18px;
+    font-size: 13px;
+  }
+
+
+  /* WHATSAPP */
+
+  .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    right: 15px;
+    bottom: 15px;
+    font-size: 26px;
+  }
+
+}
+
+
+/* =========================================
+   TRES PETITS ECRANS
+   ========================================= */
+
+@media screen and (max-width: 360px) {
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .section-heading h2,
+  .about h2,
+  .contact h2 {
+    font-size: 26px;
+  }
+
+  .visual-card {
+    transform: none;
+  }
+
+  .floating-card {
+    right: -5px;
+  }
+
+}

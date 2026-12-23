@@ -1,0 +1,798 @@
+
+/* =========================================
+   ARTISANPRO - MODELE ARTISANS
+   Créé par DevisWeb
+   ========================================= */
+
+.artisans-page {
+  --artisan-dark: #1c2530;
+  --artisan-dark-light: #2d3748;
+  --artisan-orange: #ea580c;
+  --artisan-orange-dark: #c2410c;
+  --artisan-light: #fff7ed;
+  --artisan-white: #ffffff;
+  --artisan-grey: #64748b;
+  --artisan-border: #e2e8f0;
+
+  background: white;
+  color: var(--artisan-dark);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.artisans-page * {
+  box-sizing: border-box;
+}
+
+.artisans-page section[id] {
+  scroll-margin-top: 100px;
+}
+
+/* =========================================
+   BANDEAU DEMONSTRATION
+   ========================================= */
+
+.demo-banner {
+  background: #111827;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.demo-banner a {
+  color: #fdba74;
+  font-weight: 600;
+  margin-left: 12px;
+  text-decoration: underline;
+}
+
+/* =========================================
+   NAVIGATION
+   ========================================= */
+
+.artisans-page .header {
+  background: white;
+  border-bottom: 1px solid var(--artisan-border);
+}
+
+.artisans-page .logo {
+  color: var(--artisan-dark);
+  font-size: 28px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.artisans-page .logo span {
+  color: var(--artisan-orange-dark);
+}
+
+.artisans-page .nav-links a {
+  color: var(--artisan-dark);
+  font-weight: 600;
+}
+
+.artisans-page .nav-links a:hover {
+  color: var(--artisan-orange-dark);
+}
+
+.artisans-page .menu-toggle {
+  color: var(--artisan-dark);
+}
+
+/* =========================================
+   HERO
+   ========================================= */
+
+.artisan-hero {
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  padding: 100px 0;
+  background:
+    radial-gradient(
+      circle at 90% 25%,
+      rgba(234, 88, 12, 0.22),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      #111827,
+      #2d3748
+    );
+  color: white;
+}
+
+.artisan-hero-content {
+  width: 100%;
+}
+
+.artisan-label {
+  display: inline-block;
+  background: rgba(234, 88, 12, 0.12);
+  border: 1px solid rgba(251, 146, 60, 0.4);
+  color: #fdba74;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.artisan-hero h1 {
+  font-size: clamp(36px, 6vw, 72px);
+  font-weight: 800;
+  line-height: 1.12;
+  color: white;
+  margin-bottom: 25px;
+  max-width: 800px;
+}
+
+.artisan-hero p {
+  max-width: 620px;
+  color: #cbd5e1;
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+
+.artisan-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* =========================================
+   BOUTONS
+   ========================================= */
+
+.artisan-btn,
+.artisan-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 26px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.artisan-btn {
+  background: var(--artisan-orange-dark);
+  color: white;
+}
+
+.artisan-btn:hover {
+  background: #9a3412;
+  transform: translateY(-2px);
+}
+
+.artisan-btn-outline {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  color: white;
+}
+
+.artisan-btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* =========================================
+   SECTIONS GENERALES
+   ========================================= */
+
+.artisan-section {
+  padding: 85px 0;
+}
+
+.artisan-section-title {
+  max-width: 750px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.artisan-section-title > span {
+  color: var(--artisan-orange-dark);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.artisan-section-title h2 {
+  color: var(--artisan-dark);
+  font-size: clamp(27px, 4vw, 40px);
+  line-height: 1.25;
+  margin: 12px 0 15px;
+}
+
+.artisan-section-title p {
+  color: var(--artisan-grey);
+  font-size: 16px;
+}
+
+/* =========================================
+   PRESTATIONS
+   ========================================= */
+
+.artisan-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.artisan-service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: white;
+  border: 1px solid var(--artisan-border);
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+  transition: 0.3s ease;
+}
+
+.artisan-service-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--artisan-orange);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.artisan-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--artisan-light);
+  color: var(--artisan-orange-dark);
+  border-radius: 12px;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.artisan-service-card h3 {
+  font-size: 21px;
+  color: var(--artisan-dark);
+  margin-bottom: 12px;
+}
+
+.artisan-service-card p {
+  font-size: 15px;
+  color: var(--artisan-grey);
+  margin-bottom: 22px;
+}
+
+.artisan-service-card a {
+  color: var(--artisan-orange-dark);
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  margin-top: auto;
+}
+
+.artisan-service-card a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   REALISATIONS
+   ========================================= */
+
+.artisan-projects {
+  padding: 85px 0;
+  background: #f8fafc;
+}
+
+.artisan-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.artisan-project-card {
+  background: white;
+  border: 1px solid var(--artisan-border);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+  transition: 0.3s ease;
+}
+
+.artisan-project-card:hover {
+  transform: translateY(-5px);
+}
+
+.artisan-project-image {
+  height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.artisan-project-image span {
+  font-size: 65px;
+}
+
+.project-bathroom {
+  background: linear-gradient(
+    135deg,
+    #dbeafe,
+    #93c5fd
+  );
+}
+
+.project-painting {
+  background: linear-gradient(
+    135deg,
+    #ffedd5,
+    #fdba74
+  );
+}
+
+.project-electricity {
+  background: linear-gradient(
+    135deg,
+    #fef3c7,
+    #fcd34d
+  );
+}
+
+.artisan-project-content {
+  padding: 25px;
+}
+
+.artisan-project-content h3 {
+  color: var(--artisan-dark);
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.artisan-project-content p {
+  color: var(--artisan-grey);
+  font-size: 14px;
+}
+
+/* =========================================
+   ENGAGEMENTS
+   ========================================= */
+
+.artisan-advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.artisan-advantage {
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.artisan-advantage .artisan-icon {
+  margin: 0 auto 18px;
+}
+
+.artisan-advantage h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.artisan-advantage p {
+  font-size: 14px;
+  color: var(--artisan-grey);
+}
+
+/* =========================================
+   FONCTIONNEMENT
+   ========================================= */
+
+.artisan-process {
+  background: var(--artisan-light);
+  padding: 80px 0;
+}
+
+.artisan-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.artisan-step {
+  background: white;
+  border: 1px solid #fed7aa;
+  border-radius: 14px;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.artisan-step .step-number {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--artisan-orange-dark);
+  color: white;
+  font-size: 23px;
+  font-weight: 800;
+  border-radius: 50%;
+}
+
+.artisan-step h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.artisan-step p {
+  font-size: 15px;
+  color: var(--artisan-grey);
+}
+
+/* =========================================
+   SECTION DEVIS
+   ========================================= */
+
+.artisan-quote {
+  background: var(--artisan-dark);
+  color: white;
+  padding: 85px 0;
+}
+
+.artisan-quote-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  align-items: start;
+  gap: 60px;
+}
+
+.artisan-quote-info {
+  padding-top: 30px;
+}
+
+.artisan-quote-info > span {
+  display: inline-block;
+  color: #fdba74;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.artisan-quote-info h2 {
+  color: white;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.25;
+  margin-bottom: 25px;
+}
+
+.artisan-quote-info p {
+  color: #cbd5e1;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.artisan-quote-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.artisan-quote-info li {
+  color: #ffedd5;
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+/* =========================================
+   FORMULAIRE
+   ========================================= */
+
+.artisan-form {
+  background: white;
+  color: var(--artisan-dark);
+  padding: 35px;
+  border-radius: 18px;
+  min-width: 0;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.artisan-form h3 {
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.artisan-form-group {
+  margin-bottom: 18px;
+}
+
+.artisan-form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.artisan-form-group input,
+.artisan-form-group select,
+.artisan-form-group textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 15px;
+  border: 1px solid var(--artisan-border);
+  border-radius: 8px;
+  background: #f8fafc;
+  color: var(--artisan-dark);
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.artisan-form-group input:focus,
+.artisan-form-group select:focus,
+.artisan-form-group textarea:focus {
+  border-color: var(--artisan-orange);
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.15);
+}
+
+.artisan-form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.artisan-submit {
+  width: 100%;
+  padding: 17px;
+  background: var(--artisan-orange-dark);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.artisan-submit:hover {
+  background: #9a3412;
+}
+
+.artisan-form-note {
+  margin-top: 15px;
+  font-size: 12px;
+  color: var(--artisan-grey);
+  text-align: center;
+}
+
+.artisan-form .form-status {
+  color: #047857;
+  font-size: 14px;
+  text-align: center;
+}
+
+.artisan-form .form-status:not(:empty) {
+  margin-top: 15px;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.artisan-footer {
+  background: #111827;
+  color: #94a3b8;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.artisan-footer h3 {
+  color: white;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.artisan-footer p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.artisan-footer a {
+  color: #fdba74;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.artisan-footer a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   WHATSAPP FLOTTANT
+   ========================================= */
+
+.artisans-page .whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #1c2530;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  text-decoration: none;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  transition: 0.25s ease;
+}
+
+.artisans-page .whatsapp-float:hover {
+  transform: scale(1.08);
+}
+
+.artisans-page a:focus-visible,
+.artisans-page button:focus-visible {
+  outline: 3px solid #fb923c;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   RESPONSIVE - TABLETTE
+   ========================================= */
+
+@media (max-width: 1024px) {
+
+  .artisan-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .artisan-projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .artisan-advantages-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .artisan-quote-grid {
+    gap: 35px;
+  }
+
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  .artisans-page .nav-links {
+    background: white;
+  }
+
+  .artisan-hero {
+    min-height: auto;
+    padding: 75px 0;
+  }
+
+  .artisan-hero h1 {
+    font-size: 42px;
+  }
+
+  .artisan-hero p {
+    font-size: 16px;
+  }
+
+  .artisan-section,
+  .artisan-projects,
+  .artisan-process,
+  .artisan-quote {
+    padding: 60px 0;
+  }
+
+  .artisan-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .artisan-quote-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .artisan-quote-info {
+    padding-top: 0;
+  }
+
+  .artisan-form {
+    padding: 25px;
+  }
+
+}
+
+/* =========================================
+   RESPONSIVE - PETITS ECRANS
+   ========================================= */
+
+@media (max-width: 480px) {
+
+  .demo-banner {
+    font-size: 11px;
+  }
+
+  .demo-banner a {
+    display: block;
+    margin: 5px 0 0;
+  }
+
+  .artisan-hero {
+    padding: 60px 0;
+  }
+
+  .artisan-hero h1 {
+    font-size: 34px;
+  }
+
+  .artisan-label {
+    font-size: 12px;
+  }
+
+  .artisan-hero-buttons {
+    flex-direction: column;
+  }
+
+  .artisan-btn,
+  .artisan-btn-outline {
+    width: 100%;
+    text-align: center;
+  }
+
+  .artisan-services-grid,
+  .artisan-projects-grid,
+  .artisan-advantages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .artisan-service-card {
+    padding: 25px;
+  }
+
+  .artisan-project-image {
+    height: 190px;
+  }
+
+  .artisan-form {
+    padding: 20px;
+  }
+
+  .artisan-form h3 {
+    font-size: 21px;
+  }
+
+  .artisans-page .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    bottom: 18px;
+    right: 18px;
+    font-size: 25px;
+  }
+
+}
+
+/* =========================================
+   ACCESSIBILITE
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .artisans-page *,
+  .artisans-page *::before,
+  .artisans-page *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+}
